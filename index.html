@@ -3,10 +3,26 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>xG Scout</title>
+    <title>xG Scout - Football Analytics</title>
+    <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-    <h1>Welcome to xG Scout!</h1>
-    <p>Your go-to application for expected goals data.</p>
+    <div id="app">
+        <header>
+            <h1>xG Scout</h1>
+            <p>Football Analytics Application</p>
+        </header>
+        <main>
+            <canvas id="pitch" width="800" height="500"></canvas>
+            <button id="exportData">Export Data</button>
+            <div id="shotTracking">
+                <!-- Shot tracking elements will go here -->
+            </div>
+        </main>
+        <footer>
+            <p>&copy; 2026 xG Scout</p>
+        </footer>
+    </div>
+    <script src="app.js"></script>
 </body>
 </html>
